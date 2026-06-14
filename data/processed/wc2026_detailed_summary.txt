@@ -1,0 +1,66 @@
+============================================================
+2026 FIFA WORLD CUP - TEAM SUMMARY
+============================================================
+
+Total Teams: 48
+
+AFC: 9 teams
+  - Australia
+  - Iran
+  - Iraq
+  - Japan
+  - Jordan
+  - Qatar
+  - Saudi Arabia
+  - South Korea
+  - Uzbekistan
+
+CAF: 10 teams
+  - Algeria
+  - Cape Verde
+  - DR Congo
+  - Egypt
+  - Ghana
+  - Ivory Coast
+  - Morocco
+  - Senegal
+  - South Africa
+  - Tunisia
+
+CONCACAF: 6 teams
+  - Canada
+  - Curacao
+  - Haiti
+  - Mexico
+  - Panama
+  - United States
+
+CONMEBOL: 6 teams
+  - Argentina
+  - Brazil
+  - Colombia
+  - Ecuador
+  - Paraguay
+  - Uruguay
+
+OFC: 1 teams
+  - New Zealand
+
+UEFA: 16 teams
+  - Austria
+  - Belgium
+  - Bosnia and Herzegovina
+  - Croatia
+  - Czechia
+  - England
+  - France
+  - Germany
+  - Netherlands
+  - Norway
+  - Portugal
+  - Scotland
+  - Spain
+  - Sweden
+  - Switzerland
+  - Turkey
+

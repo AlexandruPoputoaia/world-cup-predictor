@@ -1,0 +1,130 @@
+[
+  {
+    "name": "Argentina",
+    "confederation": "CONMEBOL"
+  },
+  {
+    "name": "Brazil",
+    "confederation": "CONMEBOL"
+  },
+  {
+    "name": "Mexico",
+    "confederation": "CONCACAF"
+  },
+  {
+    "name": "Canada",
+    "confederation": "CONCACAF"
+  },
+  {
+    "name": "United States",
+    "confederation": "CONCACAF"
+  },
+  {
+    "name": "Germany",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "France",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "England",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Spain",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Italy",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Netherlands",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Belgium",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Portugal",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Poland",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Denmark",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Sweden",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Norway",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Ukraine",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Serbia",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Romania",
+    "confederation": "UEFA"
+  },
+  {
+    "name": "Japan",
+    "confederation": "AFC"
+  },
+  {
+    "name": "South Korea",
+    "confederation": "AFC"
+  },
+  {
+    "name": "Australia",
+    "confederation": "AFC"
+  },
+  {
+    "name": "Saudi Arabia",
+    "confederation": "AFC"
+  },
+  {
+    "name": "Iran",
+    "confederation": "AFC"
+  },
+  {
+    "name": "Uzbekistan",
+    "confederation": "AFC"
+  },
+  {
+    "name": "Egypt",
+    "confederation": "CAF"
+  },
+  {
+    "name": "Morocco",
+    "confederation": "CAF"
+  },
+  {
+    "name": "Cameroon",
+    "confederation": "CAF"
+  },
+  {
+    "name": "Senegal",
+    "confederation": "CAF"
+  },
+  {
+    "name": "Ghana",
+    "confederation": "CAF"
+  },
+  {
+    "name": "Nigeria",
+    "confederation": "CAF"
+  }
+]

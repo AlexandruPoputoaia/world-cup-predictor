@@ -1,0 +1,61 @@
+================================================================================
+2026 FIFA WORLD CUP - TEAM RANKINGS AND STRENGTH
+================================================================================
+
+Rank   Team                 FIFA Rank    Form     Momentum   Strength  
+--------------------------------------------------------------------------------
+1      Saudi Arabia         None         100.0    100.0      75.0      
+2      Egypt                None         66.67    0.0        55.0      
+3      Argentina            None         50.0     50.0       50.0      
+4      Brazil               None         50.0     50.0       50.0      
+5      Colombia             None         50.0     50.0       50.0      
+6      Ecuador              None         50.0     50.0       50.0      
+7      Paraguay             None         50.0     50.0       50.0      
+8      Uruguay              None         50.0     50.0       50.0      
+9      Mexico               None         50.0     50.0       50.0      
+10     Canada               None         50.0     50.0       50.0      
+11     United States        None         50.0     50.0       50.0      
+12     Germany              None         50.0     50.0       50.0      
+13     France               None         0.0      0.0        50.0      
+14     England              None         50.0     50.0       50.0      
+15     Spain                None         50.0     50.0       50.0      
+16     Netherlands          None         50.0     50.0       50.0      
+17     Portugal             None         50.0     50.0       50.0      
+18     Belgium              None         50.0     50.0       50.0      
+19     Croatia              None         0.0      0.0        50.0      
+20     Switzerland          None         50.0     50.0       50.0      
+21     Sweden               None         50.0     50.0       50.0      
+22     Czechia              None         50.0     50.0       50.0      
+23     Scotland             None         50.0     50.0       50.0      
+24     Bosnia and Herzego   None         50.0     50.0       50.0      
+25     South Korea          None         50.0     50.0       50.0      
+26     Australia            None         50.0     50.0       50.0      
+27     Iran                 None         50.0     50.0       50.0      
+28     Uzbekistan           None         50.0     50.0       50.0      
+29     Morocco              None         50.0     50.0       50.0      
+30     Senegal              None         50.0     50.0       50.0      
+31     Ivory Coast          None         50.0     50.0       50.0      
+32     Tunisia              None         50.0     50.0       50.0      
+33     South Africa         None         50.0     50.0       50.0      
+34     Algeria              None         50.0     50.0       50.0      
+35     Cape Verde           None         0.0      0.0        50.0      
+36     DR Congo             None         50.0     50.0       50.0      
+37     New Zealand          None         50.0     50.0       50.0      
+38     Japan                None         50.0     40.0       48.0      
+39     Ghana                None         40.0     0.0        47.0      
+40     Curacao              None         33.33    0.0        45.0      
+41     Haiti                None         33.33    0.0        45.0      
+42     Panama               None         33.33    0.0        45.0      
+43     Austria              None         33.33    0.0        45.0      
+44     Turkey               None         40.0     40.0       45.0      
+45     Norway               None         33.33    0.0        45.0      
+46     Jordan               None         33.33    0.0        45.0      
+47     Qatar                None         41.67    25.0       42.5      
+48     Iraq                 None         40.0     20.0       41.0      
+
+================================================================================
+LEGEND:
+- Form Score: Based on W/D/L from last 10 matches (0-100)
+- Momentum: Recent performance from last 5 matches (0-100)
+- Strength: Overall team strength (0-100)
+================================================================================

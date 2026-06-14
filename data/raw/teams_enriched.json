@@ -1,0 +1,482 @@
+[
+  {
+    "name": "Argentina",
+    "confederation": "CONMEBOL",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Brazil",
+    "confederation": "CONMEBOL",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Colombia",
+    "confederation": "CONMEBOL",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Ecuador",
+    "confederation": "CONMEBOL",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Paraguay",
+    "confederation": "CONMEBOL",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Uruguay",
+    "confederation": "CONMEBOL",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Mexico",
+    "confederation": "CONCACAF",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Canada",
+    "confederation": "CONCACAF",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "United States",
+    "confederation": "CONCACAF",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Curacao",
+    "confederation": "CONCACAF",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 33.33,
+    "momentum_score": 0.0,
+    "overall_strength": 45.0,
+    "recent_matches_count": 4
+  },
+  {
+    "name": "Haiti",
+    "confederation": "CONCACAF",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 33.33,
+    "momentum_score": 0.0,
+    "overall_strength": 45.0,
+    "recent_matches_count": 5
+  },
+  {
+    "name": "Panama",
+    "confederation": "CONCACAF",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 33.33,
+    "momentum_score": 0.0,
+    "overall_strength": 45.0,
+    "recent_matches_count": 1
+  },
+  {
+    "name": "Germany",
+    "confederation": "UEFA",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "France",
+    "confederation": "UEFA",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 0.0,
+    "momentum_score": 0.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 2
+  },
+  {
+    "name": "England",
+    "confederation": "UEFA",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Spain",
+    "confederation": "UEFA",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Netherlands",
+    "confederation": "UEFA",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Portugal",
+    "confederation": "UEFA",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Belgium",
+    "confederation": "UEFA",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Austria",
+    "confederation": "UEFA",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 33.33,
+    "momentum_score": 0.0,
+    "overall_strength": 45.0,
+    "recent_matches_count": 3
+  },
+  {
+    "name": "Croatia",
+    "confederation": "UEFA",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 0.0,
+    "momentum_score": 0.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 1
+  },
+  {
+    "name": "Switzerland",
+    "confederation": "UEFA",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Sweden",
+    "confederation": "UEFA",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Czechia",
+    "confederation": "UEFA",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Turkey",
+    "confederation": "UEFA",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 40.0,
+    "momentum_score": 40.0,
+    "overall_strength": 45.0,
+    "recent_matches_count": 41
+  },
+  {
+    "name": "Scotland",
+    "confederation": "UEFA",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Bosnia and Herzegovina",
+    "confederation": "UEFA",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Norway",
+    "confederation": "UEFA",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 33.33,
+    "momentum_score": 0.0,
+    "overall_strength": 45.0,
+    "recent_matches_count": 2
+  },
+  {
+    "name": "Japan",
+    "confederation": "AFC",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 40.0,
+    "overall_strength": 48.0,
+    "recent_matches_count": 57
+  },
+  {
+    "name": "South Korea",
+    "confederation": "AFC",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Australia",
+    "confederation": "AFC",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Saudi Arabia",
+    "confederation": "AFC",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 100.0,
+    "momentum_score": 100.0,
+    "overall_strength": 75.0,
+    "recent_matches_count": 1
+  },
+  {
+    "name": "Iran",
+    "confederation": "AFC",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Uzbekistan",
+    "confederation": "AFC",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Qatar",
+    "confederation": "AFC",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 41.67,
+    "momentum_score": 25.0,
+    "overall_strength": 42.5,
+    "recent_matches_count": 4
+  },
+  {
+    "name": "Jordan",
+    "confederation": "AFC",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 33.33,
+    "momentum_score": 0.0,
+    "overall_strength": 45.0,
+    "recent_matches_count": 1
+  },
+  {
+    "name": "Iraq",
+    "confederation": "AFC",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 40.0,
+    "momentum_score": 20.0,
+    "overall_strength": 41.0,
+    "recent_matches_count": 55
+  },
+  {
+    "name": "Egypt",
+    "confederation": "CAF",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 66.67,
+    "momentum_score": 0.0,
+    "overall_strength": 55.0,
+    "recent_matches_count": 2
+  },
+  {
+    "name": "Morocco",
+    "confederation": "CAF",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Senegal",
+    "confederation": "CAF",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Ghana",
+    "confederation": "CAF",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 40.0,
+    "momentum_score": 0.0,
+    "overall_strength": 47.0,
+    "recent_matches_count": 5
+  },
+  {
+    "name": "Ivory Coast",
+    "confederation": "CAF",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Tunisia",
+    "confederation": "CAF",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "South Africa",
+    "confederation": "CAF",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Algeria",
+    "confederation": "CAF",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "Cape Verde",
+    "confederation": "CAF",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 0.0,
+    "momentum_score": 0.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 1
+  },
+  {
+    "name": "DR Congo",
+    "confederation": "CAF",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  },
+  {
+    "name": "New Zealand",
+    "confederation": "OFC",
+    "fifa_ranking": null,
+    "rating_points": null,
+    "form_score": 50.0,
+    "momentum_score": 50.0,
+    "overall_strength": 50.0,
+    "recent_matches_count": 0
+  }
+]
